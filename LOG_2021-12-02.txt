@@ -1,0 +1,2176 @@
+2021-12-02 18:31:26 TRACE: Creating sports event "12. Linz Triathlon".
+2021-12-02 18:31:26 TRACE: Trying to read from file: data/linz_tria_complete_with_dupes.csv.
+2021-12-02 18:31:26 TRACE: Found 61 lines, processing them.
+2021-12-02 18:31:26 TRACE: Current line: 1.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 37R,Daniela Hornaus,TriRun Family,0:56:25,RUN
+2021-12-02 18:31:26 TRACE: Trying to parse time "0:56:25".
+2021-12-02 18:31:26 TRACE: Returning time: 00:56:25
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: RUN #37R 00:56:25: Daniela Hornaus
+2021-12-02 18:31:26 TRACE: Current line: 2.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 33B,Karl Wakolm,Erymed Power Team,1:13:25,BIKE
+2021-12-02 18:31:26 TRACE: Trying to parse time "1:13:25".
+2021-12-02 18:31:26 TRACE: Returning time: 01:13:25
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: BIKE #33B 01:13:25: Karl Wakolm
+2021-12-02 18:31:26 TRACE: Current line: 3.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 28S,Peter Pötsch,BMW Classic,13:42,SWIM
+2021-12-02 18:31:26 TRACE: Trying to parse time "13:42".
+2021-12-02 18:31:26 TRACE: Returning time: 00:13:42
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: SWIM #28S 00:13:42: Peter Pötsch
+2021-12-02 18:31:26 TRACE: Current line: 4.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 40S,Margit Käferböck,Arbö Ladies,17:13,SWIM
+2021-12-02 18:31:26 TRACE: Trying to parse time "17:13".
+2021-12-02 18:31:26 TRACE: Returning time: 00:17:13
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: SWIM #40S 00:17:13: Margit Käferböck
+2021-12-02 18:31:26 TRACE: Current line: 5.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 32S,Stefan Jäger,FH Oberösterreich / Campus Hagenberg,21:06,SWIM
+2021-12-02 18:31:26 TRACE: Trying to parse time "21:06".
+2021-12-02 18:31:26 TRACE: Returning time: 00:21:06
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: SWIM #32S 00:21:06: Stefan Jäger
+2021-12-02 18:31:26 TRACE: Current line: 6.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 39R,Stefan Brungraber,Team Sepp`n Wirt,0:55:59,RUN
+2021-12-02 18:31:26 TRACE: Trying to parse time "0:55:59".
+2021-12-02 18:31:26 TRACE: Returning time: 00:55:59
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: RUN #39R 00:55:59: Stefan Brungraber
+2021-12-02 18:31:26 TRACE: Current line: 7.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 30R,Michaela Endmayr-Weber,RACE For Gold,1:13:44,RUN
+2021-12-02 18:31:26 TRACE: Trying to parse time "1:13:44".
+2021-12-02 18:31:26 TRACE: Returning time: 01:13:44
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: RUN #30R 01:13:44: Michaela Endmayr-Weber
+2021-12-02 18:31:26 TRACE: Current line: 8.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 40R,Klara Oberhumer,Arbö Ladies,0:58:26,RUN
+2021-12-02 18:31:26 TRACE: Trying to parse time "0:58:26".
+2021-12-02 18:31:26 TRACE: Returning time: 00:58:26
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: RUN #40R 00:58:26: Klara Oberhumer
+2021-12-02 18:31:26 TRACE: Current line: 9.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 25B,Harald Kindermann,FH Oberösterreich / Campus Steyr,1:26:12,BIKE
+2021-12-02 18:31:26 TRACE: Trying to parse time "1:26:12".
+2021-12-02 18:31:26 TRACE: Returning time: 01:26:12
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: BIKE #25B 01:26:12: Harald Kindermann
+2021-12-02 18:31:26 TRACE: Current line: 10.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 34S,Christoph Prem,ÖAMTC HRINKOW Bikes Steyr,11:59,SWIM
+2021-12-02 18:31:26 TRACE: Trying to parse time "11:59".
+2021-12-02 18:31:26 TRACE: Returning time: 00:11:59
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: SWIM #34S 00:11:59: Christoph Prem
+2021-12-02 18:31:26 TRACE: Current line: 11.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 1B,Markus Durstberger,Dursti MP,1:39:09,BIKE
+2021-12-02 18:31:26 TRACE: Trying to parse time "1:39:09".
+2021-12-02 18:31:26 TRACE: Returning time: 01:39:09
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: BIKE #1B 01:39:09: Markus Durstberger
+2021-12-02 18:31:26 TRACE: Current line: 12.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 2B,Andreas Madlmair,SV Gallneukirchen,1:12:39,BIKE
+2021-12-02 18:31:26 TRACE: Trying to parse time "1:12:39".
+2021-12-02 18:31:26 TRACE: Returning time: 01:12:39
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: BIKE #2B 01:12:39: Andreas Madlmair
+2021-12-02 18:31:26 TRACE: Current line: 13.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 34R,Stefan Füreder,ÖAMTC HRINKOW Bikes Steyr,0:40:03,RUN
+2021-12-02 18:31:26 TRACE: Trying to parse time "0:40:03".
+2021-12-02 18:31:26 TRACE: Returning time: 00:40:03
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: RUN #34R 00:40:03: Stefan Füreder
+2021-12-02 18:31:26 TRACE: Current line: 14.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 39B,Alexander Tohati,Team Sepp`n Wirt,1:24:23,BIKE
+2021-12-02 18:31:26 TRACE: Trying to parse time "1:24:23".
+2021-12-02 18:31:26 TRACE: Returning time: 01:24:23
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: BIKE #39B 01:24:23: Alexander Tohati
+2021-12-02 18:31:26 TRACE: Current line: 15.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 2S,Julia Schaffelhofer,SV Gallneukirchen,14:57,SWIM
+2021-12-02 18:31:26 TRACE: Trying to parse time "14:57".
+2021-12-02 18:31:26 TRACE: Returning time: 00:14:57
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: SWIM #2S 00:14:57: Julia Schaffelhofer
+2021-12-02 18:31:26 TRACE: Current line: 16.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 23R,Bianca Tomani,Ladies First,0:55:48,RUN
+2021-12-02 18:31:26 TRACE: Trying to parse time "0:55:48".
+2021-12-02 18:31:26 TRACE: Returning time: 00:55:48
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:26 TRACE: Trying to add the following athlete: RUN #23R 00:55:48: Bianca Tomani
+2021-12-02 18:31:26 TRACE: Current line: 17.
+2021-12-02 18:31:26 TRACE: Trying to create athlete from string: 24S,Chantal Kiefer,FernFH,21:26,SWIM
+2021-12-02 18:31:26 TRACE: Trying to parse time "21:26".
+2021-12-02 18:31:26 TRACE: Returning time: 00:21:26
+2021-12-02 18:31:26 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:26 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #24S 00:21:26: Chantal Kiefer
+2021-12-02 18:31:27 TRACE: Current line: 18.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29S,Judith Schmidsberger,Die Drei,14:53,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:53
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #29S 00:14:53: Judith Schmidsberger
+2021-12-02 18:31:27 TRACE: Current line: 19.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26R,Conrad Anderl,Ortho Express / Wanggo Endurance Team,0:47:09,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:09".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:09
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #26R 00:47:09: Conrad Anderl
+2021-12-02 18:31:27 TRACE: Current line: 20.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24R,Walter Müllner,FernFH,0:48:16,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:48:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:48:16
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #24R 00:48:16: Walter Müllner
+2021-12-02 18:31:27 TRACE: Current line: 21.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28R,Joseph Honeder,BMW Classic,0:46:58,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:46:58".
+2021-12-02 18:31:27 TRACE: Returning time: 00:46:58
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #28R 00:46:58: Joseph Honeder
+2021-12-02 18:31:27 TRACE: Current line: 22.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35B,Herta Mair,IRONTEAM Eferding Cell Active,1:26:28,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:28".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:28
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #35B 01:26:28: Herta Mair
+2021-12-02 18:31:27 TRACE: Current line: 23.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21B,Roman Burgsteiner,Die Atheisten,1:24:02,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:24:02".
+2021-12-02 18:31:27 TRACE: Returning time: 01:24:02
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #21B 01:24:02: Roman Burgsteiner
+2021-12-02 18:31:27 TRACE: Current line: 24.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40B,Doris Weiß,Arbö Ladies,1:30:05,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:30:05".
+2021-12-02 18:31:27 TRACE: Returning time: 01:30:05
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #40B 01:30:05: Doris Weiß
+2021-12-02 18:31:27 TRACE: Current line: 25.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31B,Daniel Weinberger,Tri Team Kaiser 1,1:27:11,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:27:11".
+2021-12-02 18:31:27 TRACE: Returning time: 01:27:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #31B 01:27:11: Daniel Weinberger
+2021-12-02 18:31:27 TRACE: Current line: 26.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23S,Joanna Planke,Ladies First,17:11,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:11".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #23S 00:17:11: Joanna Planke
+2021-12-02 18:31:27 TRACE: Current line: 27.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24B,Walter Müllner,FernFH,1:27:12,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:27:12".
+2021-12-02 18:31:27 TRACE: Returning time: 01:27:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #24B 01:27:12: Walter Müllner
+2021-12-02 18:31:27 TRACE: Current line: 28.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2R,Harald Seibert,SV Gallneukirchen,0:47:11,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:11".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #2R 00:47:11: Harald Seibert
+2021-12-02 18:31:27 TRACE: Current line: 29.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35R,Stephan Ott,IRONTEAM Eferding Cell Active,0:50:26,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:50:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:50:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #35R 00:50:26: Stephan Ott
+2021-12-02 18:31:27 TRACE: Current line: 30.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28B,Helmut Schürhagl,BMW Classic,1:16:18,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:16:18".
+2021-12-02 18:31:27 TRACE: Returning time: 01:16:18
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #28B 01:16:18: Helmut Schürhagl
+2021-12-02 18:31:27 TRACE: Current line: 31.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31R,Angelika Gottinger,Tri Team Kaiser 1,0:58:12,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:58:12".
+2021-12-02 18:31:27 TRACE: Returning time: 00:58:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #31R 00:58:12: Angelika Gottinger
+2021-12-02 18:31:27 TRACE: Current line: 32.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37S,Fabian Hornaus,TriRun Family,15:43,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "15:43".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:43
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #37S 00:15:43: Fabian Hornaus
+2021-12-02 18:31:27 TRACE: Current line: 33.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 13S,Carlo Pedersoli,Bud Spencer & Terence Hill,DNF,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "DNF".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #13S 23:59:59: Carlo Pedersoli
+2021-12-02 18:31:27 TRACE: Current line: 34.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37B,Hubert Lehenbauer,TriRun Family,1:18:30,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:18:30".
+2021-12-02 18:31:27 TRACE: Returning time: 01:18:30
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #37B 01:18:30: Hubert Lehenbauer
+2021-12-02 18:31:27 TRACE: Current line: 35.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39S,Stefan Enzenebner,Team Sepp`n Wirt,18:33,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "18:33".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:33
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #39S 00:18:33: Stefan Enzenebner
+2021-12-02 18:31:27 TRACE: Current line: 36.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23B,Katrin Ecker,Ladies First,1:34:21,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:34:21".
+2021-12-02 18:31:27 TRACE: Returning time: 01:34:21
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #23B 01:34:21: Katrin Ecker
+2021-12-02 18:31:27 TRACE: Current line: 37.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26B,Daniel Pettinger,Ortho Express / Wanggo Endurance Team,1:05:38,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:05:38".
+2021-12-02 18:31:27 TRACE: Returning time: 01:05:38
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #26B 01:05:38: Daniel Pettinger
+2021-12-02 18:31:27 TRACE: Current line: 38.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30B,Dietmar Endmayr,RACE For Gold,1:54:08,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:54:08".
+2021-12-02 18:31:27 TRACE: Returning time: 01:54:08
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #30B 01:54:08: Dietmar Endmayr
+2021-12-02 18:31:27 TRACE: Current line: 39.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21S,Michael Hausmann,Die Atheisten,20:22,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "20:22".
+2021-12-02 18:31:27 TRACE: Returning time: 00:20:22
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #21S 00:20:22: Michael Hausmann
+2021-12-02 18:31:27 TRACE: Current line: 40.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1S,Jakob Durstberger,Dursti MP,18:34,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "18:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:34
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #1S 00:18:34: Jakob Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 41.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38R,Christoph Strassmayer,Erstversuch,0:56:54,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:54".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:54
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #38R 00:56:54: Christoph Strassmayer
+2021-12-02 18:31:27 TRACE: Current line: 42.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30S,Anne Weber,RACE For Gold,21:15,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:15
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #30S 00:21:15: Anne Weber
+2021-12-02 18:31:27 TRACE: Current line: 43.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33S,Thomas Skarzynski,Erymed Power Team,14:52,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:52".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:52
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #33S 00:14:52: Thomas Skarzynski
+2021-12-02 18:31:27 TRACE: Current line: 44.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21R,Wolfgang Pramhas,Die Atheisten,1:03:37,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:03:37".
+2021-12-02 18:31:27 TRACE: Returning time: 01:03:37
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #21R 01:03:37: Wolfgang Pramhas
+2021-12-02 18:31:27 TRACE: Current line: 45.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 12B,Jan Ullrich,Doping Is Fun,Obviously disqualified...,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "Obviously disqualified...".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #12B 23:59:59: Jan Ullrich
+2021-12-02 18:31:27 TRACE: Current line: 46.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33R,Thomas Aichbauer,Erymed Power Team,0:44:38,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:44:38".
+2021-12-02 18:31:27 TRACE: Returning time: 00:44:38
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #33R 00:44:38: Thomas Aichbauer
+2021-12-02 18:31:27 TRACE: Current line: 47.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29B,Manfred Mühlbacher,Die Drei,1:19:04,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:19:04".
+2021-12-02 18:31:27 TRACE: Returning time: 01:19:04
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #29B 01:19:04: Manfred Mühlbacher
+2021-12-02 18:31:27 TRACE: Current line: 48.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25R,Werner Wetzlinger,FH Oberösterreich / Campus Steyr,0:47:50,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:50".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:50
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #25R 00:47:50: Werner Wetzlinger
+2021-12-02 18:31:27 TRACE: Current line: 49.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32B,Klaus Schönberger,FH Oberösterreich / Campus Hagenberg,1:29:41,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:29:41".
+2021-12-02 18:31:27 TRACE: Returning time: 01:29:41
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #32B 01:29:41: Klaus Schönberger
+2021-12-02 18:31:27 TRACE: Current line: 50.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35S,Erwin Schwarzbauer,IRONTEAM Eferding Cell Active,17:08,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:08".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:08
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #35S 00:17:08: Erwin Schwarzbauer
+2021-12-02 18:31:27 TRACE: Current line: 51.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29R,Thomas Pattinger,Die Drei,0:45:53,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:45:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:45:53
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #29R 00:45:53: Thomas Pattinger
+2021-12-02 18:31:27 TRACE: Current line: 52.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34B,Karl Tutschek,ÖAMTC HRINKOW Bikes Steyr,1:09:49,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:09:49".
+2021-12-02 18:31:27 TRACE: Returning time: 01:09:49
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #34B 01:09:49: Karl Tutschek
+2021-12-02 18:31:27 TRACE: Current line: 53.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26S,Daniela Weber,Ortho Express / Wanggo Endurance Team,19:02,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #26S 00:19:02: Daniela Weber
+2021-12-02 18:31:27 TRACE: Current line: 54.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1R,Georg Durstberger,Dursti MP,0:56:22,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:22".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:22
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #1R 00:56:22: Georg Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 55.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25B,Harald Kindermann,FH Oberösterreich / Campus Steyr,1:26:12,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:12".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #25B 01:26:12: Harald Kindermann
+2021-12-02 18:31:27 ERROR: Athlete already existing in collection, throwing exception!
+2021-12-02 18:31:27 TRACE: Creating sports event "10. Linzer Sparkasse City Night Run".
+2021-12-02 18:31:27 TRACE: Trying to read from file: data/linz_night_run.csv.
+2021-12-02 18:31:27 TRACE: Found 52 lines, processing them.
+2021-12-02 18:31:27 TRACE: Current line: 1.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 173,Stütz Christian Dr. med. univ.,Freistadt,0:19:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #173 00:19:07: Stütz Christian Dr. med. univ.
+2021-12-02 18:31:27 TRACE: Current line: 2.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 725,Leitenbauer Manfred,,0:19:01
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:01".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:01
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #725 00:19:01: Leitenbauer Manfred
+2021-12-02 18:31:27 TRACE: Current line: 3.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1019,Kamenschak Kevin,Oberbank,0:15:42
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:15:42".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:42
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1019 00:15:42: Kamenschak Kevin
+2021-12-02 18:31:27 TRACE: Current line: 4.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 527,Ratzenböck Jürgen Di,FHOÖ Sportsteam,0:19:01
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:01".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:01
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #527 00:19:01: Ratzenböck Jürgen Di
+2021-12-02 18:31:27 TRACE: Current line: 5.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 713,Pölzgutter Christoph,Askö,0:16:17
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:17".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:17
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #713 00:16:17: Pölzgutter Christoph
+2021-12-02 18:31:27 TRACE: Current line: 6.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1051,Lahmer Gerald,,0:16:48
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:48".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:48
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1051 00:16:48: Lahmer Gerald
+2021-12-02 18:31:27 TRACE: Current line: 7.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 129,Gstöttner Simon,Lenzing,0:18:27
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:27".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:27
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #129 00:18:27: Gstöttner Simon
+2021-12-02 18:31:27 TRACE: Current line: 8.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 842,Radlmayr Alois,TriRun Linz,0:18:19
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:19".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:19
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #842 00:18:19: Radlmayr Alois
+2021-12-02 18:31:27 TRACE: Current line: 9.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 820,Pilat Marco,,0:18:19
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:19".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:19
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #820 00:18:19: Pilat Marco
+2021-12-02 18:31:27 TRACE: Current line: 10.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 975,Leitenbauer Paul,LAC Amateure Steyr,0:16:33
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:33".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:33
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #975 00:16:33: Leitenbauer Paul
+2021-12-02 18:31:27 TRACE: Current line: 11.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 854,Schöber Matthäus,TriRun Linz,0:17:27
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:27".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:27
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #854 00:17:27: Schöber Matthäus
+2021-12-02 18:31:27 TRACE: Current line: 12.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1940,The Flash,DC Comics,Too fast to measure!
+2021-12-02 18:31:27 TRACE: Trying to parse time "Too fast to measure!".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1940 23:59:59: The Flash
+2021-12-02 18:31:27 TRACE: Current line: 13.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 679,Bamberger Michael .,Immo GmbH,0:17:31
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:31".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:31
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #679 00:17:31: Bamberger Michael .
+2021-12-02 18:31:27 TRACE: Current line: 14.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 529,Michal Lewandowski MSc,Linz,0:18:53
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:53
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #529 00:18:53: Michal Lewandowski MSc
+2021-12-02 18:31:27 TRACE: Current line: 15.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Current line: 16.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 712,Nishimura Shogo,Linz,0:16:41
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:41".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:41
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #712 00:16:41: Nishimura Shogo
+2021-12-02 18:31:27 TRACE: Current line: 17.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 994,Kosgei Isaac-Toroitich,Zehnkampf Union,0:15:13
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:15:13".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:13
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #994 00:15:13: Kosgei Isaac-Toroitich
+2021-12-02 18:31:27 TRACE: Current line: 18.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 637,Jung Manuel,2radchaoten.com,0:18:35
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:35".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:35
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Current line: 19.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 633,Natmessnig Herwig Mag.,KV Klagenfurt,0:18:51
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:51".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:51
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #633 00:18:51: Natmessnig Herwig Mag.
+2021-12-02 18:31:27 TRACE: Current line: 20.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1056,Herndler Sigrid,laufend-besser.at,0:19:02
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1056 00:19:02: Herndler Sigrid
+2021-12-02 18:31:27 TRACE: Current line: 21.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 159,Fürst Andreas,Lasberg,0:18:10
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:10".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:10
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #159 00:18:10: Fürst Andreas
+2021-12-02 18:31:27 TRACE: Current line: 22.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 875,Mayrhofer Franz,TriRun Linz,0:17:21
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:21".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:21
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #875 00:17:21: Mayrhofer Franz
+2021-12-02 18:31:27 TRACE: Current line: 23.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 851,Plank Ronald,TriRun Linz,0:17:55
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:55".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:55
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #851 00:17:55: Plank Ronald
+2021-12-02 18:31:27 TRACE: Current line: 24.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 827,Weidenauer Moritz,TriRun Linz,0:18:59
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #827 00:18:59: Weidenauer Moritz
+2021-12-02 18:31:27 TRACE: Current line: 25.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 583,Fegerl Michael,Tri Team 1. USC Traun,0:19:14
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:14".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:14
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #583 00:19:14: Fegerl Michael
+2021-12-02 18:31:27 TRACE: Current line: 26.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 716,Ferdinand Hager,Bike Team Ginner,0:18:03
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:03".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:03
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #716 00:18:03: Ferdinand Hager
+2021-12-02 18:31:27 TRACE: Current line: 27.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 666,Huber Markus,TriRun Linz,0:18:05
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:05".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:05
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #666 00:18:05: Huber Markus
+2021-12-02 18:31:27 TRACE: Current line: 28.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 239,Ortner Dominik,DCC Danube Cycling Club,0:18:18
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:18".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:18
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #239 00:18:18: Ortner Dominik
+2021-12-02 18:31:27 TRACE: Current line: 29.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 389,Exel Dominik,Ried In Traunkreis,0:17:51
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:51".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:51
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Current line: 30.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 366,Adriaans Erwin,Solvistas,0:18:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #366 00:18:06: Adriaans Erwin
+2021-12-02 18:31:27 TRACE: Current line: 31.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33,Lindorfer Manuel,Sportunion Arnreit,0:18:30
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:30".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:30
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #33 00:18:30: Lindorfer Manuel
+2021-12-02 18:31:27 TRACE: Current line: 32.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 805,Kastl Wolfgang,,0:18:02
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:02
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #805 00:18:02: Kastl Wolfgang
+2021-12-02 18:31:27 TRACE: Current line: 33.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 659,Böhm Florian,Haidersport,0:17:52
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:52".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:52
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #659 00:17:52: Böhm Florian
+2021-12-02 18:31:27 TRACE: Current line: 34.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 628,Graschitz Daniel LL.M.(WU),Linz,0:17:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #628 00:17:07: Graschitz Daniel LL.M.(WU)
+2021-12-02 18:31:27 TRACE: Current line: 35.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 383,Dutzler Markus,Ried In Traunkreis,0:19:16
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:16
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #383 00:19:16: Dutzler Markus
+2021-12-02 18:31:27 TRACE: Current line: 36.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 759,Ahammer Daniel,,0:18:24
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:24".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:24
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #759 00:18:24: Ahammer Daniel
+2021-12-02 18:31:27 TRACE: Current line: 37.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1039,Kaufmann Lukas,Immo United Running,0:17:55
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:55".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:55
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1039 00:17:55: Kaufmann Lukas
+2021-12-02 18:31:27 TRACE: Current line: 38.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1053,Schuster Bernadette,SK VÖEST,0:18:15
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:15
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1053 00:18:15: Schuster Bernadette
+2021-12-02 18:31:27 TRACE: Current line: 39.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 764,Pansi Marco,,0:19:09
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:09".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:09
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #764 00:19:09: Pansi Marco
+2021-12-02 18:31:27 TRACE: Current line: 40.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 671,Oberleithner Klemens,RATS Amstetten,0:16:53
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:53
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #671 00:16:53: Oberleithner Klemens
+2021-12-02 18:31:27 TRACE: Current line: 41.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 219,Hofer Elias,Linz,0:19:16
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:16
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #219 00:19:16: Hofer Elias
+2021-12-02 18:31:27 TRACE: Current line: 42.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 225,Hell Christian Mag.,BSV Land OÖ,0:17:59
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #225 00:17:59: Hell Christian Mag.
+2021-12-02 18:31:27 TRACE: Current line: 43.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1032,Ryan Alan,,0:19:00
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:00".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:00
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1032 00:19:00: Ryan Alan
+2021-12-02 18:31:27 TRACE: Current line: 44.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 670,Oberleithner Lukas,RATS Amstetten,0:17:59
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #670 00:17:59: Oberleithner Lukas
+2021-12-02 18:31:27 TRACE: Current line: 45.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 563,Jungbauer Thomas,Askö Laufwunder Steyr /Machsport,0:18:34
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:34
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #563 00:18:34: Jungbauer Thomas
+2021-12-02 18:31:27 TRACE: Current line: 46.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 384,Gebeshuber David,Ried In Traunkreis,0:19:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #384 00:19:07: Gebeshuber David
+2021-12-02 18:31:27 TRACE: Current line: 47.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 419,Florian Eckerstorfer,SwimBikeRun Enns,0:18:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #419 00:18:07: Florian Eckerstorfer
+2021-12-02 18:31:27 TRACE: Current line: 48.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1040,Thompson Natalie,,0:19:15
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:15
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1040 00:19:15: Thompson Natalie
+2021-12-02 18:31:27 TRACE: Current line: 49.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 853,Reichel Felix,TriRun Linz,0:17:34
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:34
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #853 00:17:34: Reichel Felix
+2021-12-02 18:31:27 TRACE: Current line: 50.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40,Rabiser Rick Dr.,Linz,0:18:04
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:04".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:04
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #40 00:18:04: Rabiser Rick Dr.
+2021-12-02 18:31:27 TRACE: Current line: 51.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 433,Unger Alex,ASKÖ Swim Bike Run Enns,0:17:20
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:20".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:20
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #433 00:17:20: Unger Alex
+2021-12-02 18:31:27 TRACE: Finished reading from file: data/linz_night_run.csv.
+2021-12-02 18:31:27 TRACE: Creating sports event "12. Linz Triathlon".
+2021-12-02 18:31:27 TRACE: Trying to read from file: data/linz_tria_complete.csv.
+2021-12-02 18:31:27 TRACE: Found 60 lines, processing them.
+2021-12-02 18:31:27 TRACE: Current line: 1.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37R,Daniela Hornaus,TriRun Family,0:56:25,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:25".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:25
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #37R 00:56:25: Daniela Hornaus
+2021-12-02 18:31:27 TRACE: Current line: 2.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33B,Karl Wakolm,Erymed Power Team,1:13:25,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:13:25".
+2021-12-02 18:31:27 TRACE: Returning time: 01:13:25
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #33B 01:13:25: Karl Wakolm
+2021-12-02 18:31:27 TRACE: Current line: 3.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28S,Peter Pötsch,BMW Classic,13:42,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "13:42".
+2021-12-02 18:31:27 TRACE: Returning time: 00:13:42
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #28S 00:13:42: Peter Pötsch
+2021-12-02 18:31:27 TRACE: Current line: 4.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40S,Margit Käferböck,Arbö Ladies,17:13,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:13".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:13
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #40S 00:17:13: Margit Käferböck
+2021-12-02 18:31:27 TRACE: Current line: 5.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32S,Stefan Jäger,FH Oberösterreich / Campus Hagenberg,21:06,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:06
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #32S 00:21:06: Stefan Jäger
+2021-12-02 18:31:27 TRACE: Current line: 6.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39R,Stefan Brungraber,Team Sepp`n Wirt,0:55:59,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:55:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:55:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #39R 00:55:59: Stefan Brungraber
+2021-12-02 18:31:27 TRACE: Current line: 7.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30R,Michaela Endmayr-Weber,RACE For Gold,1:13:44,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:13:44".
+2021-12-02 18:31:27 TRACE: Returning time: 01:13:44
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #30R 01:13:44: Michaela Endmayr-Weber
+2021-12-02 18:31:27 TRACE: Current line: 8.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40R,Klara Oberhumer,Arbö Ladies,0:58:26,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:58:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:58:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #40R 00:58:26: Klara Oberhumer
+2021-12-02 18:31:27 TRACE: Current line: 9.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34S,Christoph Prem,ÖAMTC HRINKOW Bikes Steyr,11:59,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "11:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:11:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #34S 00:11:59: Christoph Prem
+2021-12-02 18:31:27 TRACE: Current line: 10.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1B,Markus Durstberger,Dursti MP,1:39:09,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:39:09".
+2021-12-02 18:31:27 TRACE: Returning time: 01:39:09
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #1B 01:39:09: Markus Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 11.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2B,Andreas Madlmair,SV Gallneukirchen,1:12:39,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:12:39".
+2021-12-02 18:31:27 TRACE: Returning time: 01:12:39
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #2B 01:12:39: Andreas Madlmair
+2021-12-02 18:31:27 TRACE: Current line: 12.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34R,Stefan Füreder,ÖAMTC HRINKOW Bikes Steyr,0:40:03,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:40:03".
+2021-12-02 18:31:27 TRACE: Returning time: 00:40:03
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #34R 00:40:03: Stefan Füreder
+2021-12-02 18:31:27 TRACE: Current line: 13.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39B,Alexander Tohati,Team Sepp`n Wirt,1:24:23,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:24:23".
+2021-12-02 18:31:27 TRACE: Returning time: 01:24:23
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #39B 01:24:23: Alexander Tohati
+2021-12-02 18:31:27 TRACE: Current line: 14.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2S,Julia Schaffelhofer,SV Gallneukirchen,14:57,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:57".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:57
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #2S 00:14:57: Julia Schaffelhofer
+2021-12-02 18:31:27 TRACE: Current line: 15.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23R,Bianca Tomani,Ladies First,0:55:48,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:55:48".
+2021-12-02 18:31:27 TRACE: Returning time: 00:55:48
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #23R 00:55:48: Bianca Tomani
+2021-12-02 18:31:27 TRACE: Current line: 16.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24S,Chantal Kiefer,FernFH,21:26,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #24S 00:21:26: Chantal Kiefer
+2021-12-02 18:31:27 TRACE: Current line: 17.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29S,Judith Schmidsberger,Die Drei,14:53,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:53
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #29S 00:14:53: Judith Schmidsberger
+2021-12-02 18:31:27 TRACE: Current line: 18.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26R,Conrad Anderl,Ortho Express / Wanggo Endurance Team,0:47:09,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:09".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:09
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #26R 00:47:09: Conrad Anderl
+2021-12-02 18:31:27 TRACE: Current line: 19.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24R,Walter Müllner,FernFH,0:48:16,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:48:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:48:16
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #24R 00:48:16: Walter Müllner
+2021-12-02 18:31:27 TRACE: Current line: 20.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28R,Joseph Honeder,BMW Classic,0:46:58,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:46:58".
+2021-12-02 18:31:27 TRACE: Returning time: 00:46:58
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #28R 00:46:58: Joseph Honeder
+2021-12-02 18:31:27 TRACE: Current line: 21.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35B,Herta Mair,IRONTEAM Eferding Cell Active,1:26:28,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:28".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:28
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #35B 01:26:28: Herta Mair
+2021-12-02 18:31:27 TRACE: Current line: 22.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21B,Roman Burgsteiner,Die Atheisten,1:24:02,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:24:02".
+2021-12-02 18:31:27 TRACE: Returning time: 01:24:02
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #21B 01:24:02: Roman Burgsteiner
+2021-12-02 18:31:27 TRACE: Current line: 23.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40B,Doris Weiß,Arbö Ladies,1:30:05,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:30:05".
+2021-12-02 18:31:27 TRACE: Returning time: 01:30:05
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #40B 01:30:05: Doris Weiß
+2021-12-02 18:31:27 TRACE: Current line: 24.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31B,Daniel Weinberger,Tri Team Kaiser 1,1:27:11,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:27:11".
+2021-12-02 18:31:27 TRACE: Returning time: 01:27:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #31B 01:27:11: Daniel Weinberger
+2021-12-02 18:31:27 TRACE: Current line: 25.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23S,Joanna Planke,Ladies First,17:11,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:11".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #23S 00:17:11: Joanna Planke
+2021-12-02 18:31:27 TRACE: Current line: 26.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24B,Walter Müllner,FernFH,1:27:12,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:27:12".
+2021-12-02 18:31:27 TRACE: Returning time: 01:27:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #24B 01:27:12: Walter Müllner
+2021-12-02 18:31:27 TRACE: Current line: 27.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2R,Harald Seibert,SV Gallneukirchen,0:47:11,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:11".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #2R 00:47:11: Harald Seibert
+2021-12-02 18:31:27 TRACE: Current line: 28.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35R,Stephan Ott,IRONTEAM Eferding Cell Active,0:50:26,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:50:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:50:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #35R 00:50:26: Stephan Ott
+2021-12-02 18:31:27 TRACE: Current line: 29.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28B,Helmut Schürhagl,BMW Classic,1:16:18,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:16:18".
+2021-12-02 18:31:27 TRACE: Returning time: 01:16:18
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #28B 01:16:18: Helmut Schürhagl
+2021-12-02 18:31:27 TRACE: Current line: 30.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31R,Angelika Gottinger,Tri Team Kaiser 1,0:58:12,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:58:12".
+2021-12-02 18:31:27 TRACE: Returning time: 00:58:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #31R 00:58:12: Angelika Gottinger
+2021-12-02 18:31:27 TRACE: Current line: 31.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37S,Fabian Hornaus,TriRun Family,15:43,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "15:43".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:43
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #37S 00:15:43: Fabian Hornaus
+2021-12-02 18:31:27 TRACE: Current line: 32.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 13S,Carlo Pedersoli,Bud Spencer & Terence Hill,DNF,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "DNF".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #13S 23:59:59: Carlo Pedersoli
+2021-12-02 18:31:27 TRACE: Current line: 33.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37B,Hubert Lehenbauer,TriRun Family,1:18:30,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:18:30".
+2021-12-02 18:31:27 TRACE: Returning time: 01:18:30
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #37B 01:18:30: Hubert Lehenbauer
+2021-12-02 18:31:27 TRACE: Current line: 34.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39S,Stefan Enzenebner,Team Sepp`n Wirt,18:33,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "18:33".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:33
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #39S 00:18:33: Stefan Enzenebner
+2021-12-02 18:31:27 TRACE: Current line: 35.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23B,Katrin Ecker,Ladies First,1:34:21,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:34:21".
+2021-12-02 18:31:27 TRACE: Returning time: 01:34:21
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #23B 01:34:21: Katrin Ecker
+2021-12-02 18:31:27 TRACE: Current line: 36.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26B,Daniel Pettinger,Ortho Express / Wanggo Endurance Team,1:05:38,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:05:38".
+2021-12-02 18:31:27 TRACE: Returning time: 01:05:38
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #26B 01:05:38: Daniel Pettinger
+2021-12-02 18:31:27 TRACE: Current line: 37.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30B,Dietmar Endmayr,RACE For Gold,1:54:08,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:54:08".
+2021-12-02 18:31:27 TRACE: Returning time: 01:54:08
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #30B 01:54:08: Dietmar Endmayr
+2021-12-02 18:31:27 TRACE: Current line: 38.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21S,Michael Hausmann,Die Atheisten,20:22,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "20:22".
+2021-12-02 18:31:27 TRACE: Returning time: 00:20:22
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #21S 00:20:22: Michael Hausmann
+2021-12-02 18:31:27 TRACE: Current line: 39.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1S,Jakob Durstberger,Dursti MP,18:34,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "18:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:34
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #1S 00:18:34: Jakob Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 40.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38R,Christoph Strassmayer,Erstversuch,0:56:54,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:54".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:54
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #38R 00:56:54: Christoph Strassmayer
+2021-12-02 18:31:27 TRACE: Current line: 41.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30S,Anne Weber,RACE For Gold,21:15,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:15
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #30S 00:21:15: Anne Weber
+2021-12-02 18:31:27 TRACE: Current line: 42.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33S,Thomas Skarzynski,Erymed Power Team,14:52,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:52".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:52
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #33S 00:14:52: Thomas Skarzynski
+2021-12-02 18:31:27 TRACE: Current line: 43.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21R,Wolfgang Pramhas,Die Atheisten,1:03:37,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:03:37".
+2021-12-02 18:31:27 TRACE: Returning time: 01:03:37
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #21R 01:03:37: Wolfgang Pramhas
+2021-12-02 18:31:27 TRACE: Current line: 44.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 12B,Jan Ullrich,Doping Is Fun,Obviously disqualified...,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "Obviously disqualified...".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #12B 23:59:59: Jan Ullrich
+2021-12-02 18:31:27 TRACE: Current line: 45.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33R,Thomas Aichbauer,Erymed Power Team,0:44:38,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:44:38".
+2021-12-02 18:31:27 TRACE: Returning time: 00:44:38
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #33R 00:44:38: Thomas Aichbauer
+2021-12-02 18:31:27 TRACE: Current line: 46.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29B,Manfred Mühlbacher,Die Drei,1:19:04,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:19:04".
+2021-12-02 18:31:27 TRACE: Returning time: 01:19:04
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #29B 01:19:04: Manfred Mühlbacher
+2021-12-02 18:31:27 TRACE: Current line: 47.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25R,Werner Wetzlinger,FH Oberösterreich / Campus Steyr,0:47:50,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:50".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:50
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #25R 00:47:50: Werner Wetzlinger
+2021-12-02 18:31:27 TRACE: Current line: 48.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32B,Klaus Schönberger,FH Oberösterreich / Campus Hagenberg,1:29:41,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:29:41".
+2021-12-02 18:31:27 TRACE: Returning time: 01:29:41
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #32B 01:29:41: Klaus Schönberger
+2021-12-02 18:31:27 TRACE: Current line: 49.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35S,Erwin Schwarzbauer,IRONTEAM Eferding Cell Active,17:08,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:08".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:08
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #35S 00:17:08: Erwin Schwarzbauer
+2021-12-02 18:31:27 TRACE: Current line: 50.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29R,Thomas Pattinger,Die Drei,0:45:53,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:45:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:45:53
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #29R 00:45:53: Thomas Pattinger
+2021-12-02 18:31:27 TRACE: Current line: 51.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34B,Karl Tutschek,ÖAMTC HRINKOW Bikes Steyr,1:09:49,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:09:49".
+2021-12-02 18:31:27 TRACE: Returning time: 01:09:49
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #34B 01:09:49: Karl Tutschek
+2021-12-02 18:31:27 TRACE: Current line: 52.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26S,Daniela Weber,Ortho Express / Wanggo Endurance Team,19:02,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #26S 00:19:02: Daniela Weber
+2021-12-02 18:31:27 TRACE: Current line: 53.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1R,Georg Durstberger,Dursti MP,0:56:22,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:22".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:22
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #1R 00:56:22: Georg Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 54.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25B,Harald Kindermann,FH Oberösterreich / Campus Steyr,1:26:12,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:12".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #25B 01:26:12: Harald Kindermann
+2021-12-02 18:31:27 TRACE: Current line: 55.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38B,Wolfgang Schneider,Erstversuch,1:26:16,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:16".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:16
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #38B 01:26:16: Wolfgang Schneider
+2021-12-02 18:31:27 TRACE: Current line: 56.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25S,Michal Karpowicz,FH Oberösterreich / Campus Steyr,17:03,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:03".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:03
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #25S 00:17:03: Michal Karpowicz
+2021-12-02 18:31:27 TRACE: Current line: 57.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38S,Michael Kienberger,Erstversuch,20:31,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "20:31".
+2021-12-02 18:31:27 TRACE: Returning time: 00:20:31
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #38S 00:20:31: Michael Kienberger
+2021-12-02 18:31:27 TRACE: Current line: 58.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32R,Lukas Koblmüller,FH Oberösterreich / Campus Hagenberg,0:52:32,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:52:32".
+2021-12-02 18:31:27 TRACE: Returning time: 00:52:32
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #32R 00:52:32: Lukas Koblmüller
+2021-12-02 18:31:27 TRACE: Current line: 59.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31S,Jaqueline Forster,Tri Team Kaiser 1,17:41,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:41".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:41
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #31S 00:17:41: Jaqueline Forster
+2021-12-02 18:31:27 TRACE: Finished reading from file: data/linz_tria_complete.csv.
+2021-12-02 18:31:27 TRACE: Creating sports event "10. Linzer Sparkasse City Night Run".
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 123.
+2021-12-02 18:31:27 TRACE: Could not find athlete 123, returning null.
+2021-12-02 18:31:27 TRACE: Trying to read from file: data/linz_night_run.csv.
+2021-12-02 18:31:27 TRACE: Found 52 lines, processing them.
+2021-12-02 18:31:27 TRACE: Current line: 1.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 173,Stütz Christian Dr. med. univ.,Freistadt,0:19:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #173 00:19:07: Stütz Christian Dr. med. univ.
+2021-12-02 18:31:27 TRACE: Current line: 2.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 725,Leitenbauer Manfred,,0:19:01
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:01".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:01
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #725 00:19:01: Leitenbauer Manfred
+2021-12-02 18:31:27 TRACE: Current line: 3.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1019,Kamenschak Kevin,Oberbank,0:15:42
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:15:42".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:42
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1019 00:15:42: Kamenschak Kevin
+2021-12-02 18:31:27 TRACE: Current line: 4.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 527,Ratzenböck Jürgen Di,FHOÖ Sportsteam,0:19:01
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:01".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:01
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #527 00:19:01: Ratzenböck Jürgen Di
+2021-12-02 18:31:27 TRACE: Current line: 5.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 713,Pölzgutter Christoph,Askö,0:16:17
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:17".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:17
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #713 00:16:17: Pölzgutter Christoph
+2021-12-02 18:31:27 TRACE: Current line: 6.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1051,Lahmer Gerald,,0:16:48
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:48".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:48
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1051 00:16:48: Lahmer Gerald
+2021-12-02 18:31:27 TRACE: Current line: 7.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 129,Gstöttner Simon,Lenzing,0:18:27
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:27".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:27
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #129 00:18:27: Gstöttner Simon
+2021-12-02 18:31:27 TRACE: Current line: 8.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 842,Radlmayr Alois,TriRun Linz,0:18:19
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:19".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:19
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #842 00:18:19: Radlmayr Alois
+2021-12-02 18:31:27 TRACE: Current line: 9.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 820,Pilat Marco,,0:18:19
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:19".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:19
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #820 00:18:19: Pilat Marco
+2021-12-02 18:31:27 TRACE: Current line: 10.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 975,Leitenbauer Paul,LAC Amateure Steyr,0:16:33
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:33".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:33
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #975 00:16:33: Leitenbauer Paul
+2021-12-02 18:31:27 TRACE: Current line: 11.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 854,Schöber Matthäus,TriRun Linz,0:17:27
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:27".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:27
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #854 00:17:27: Schöber Matthäus
+2021-12-02 18:31:27 TRACE: Current line: 12.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1940,The Flash,DC Comics,Too fast to measure!
+2021-12-02 18:31:27 TRACE: Trying to parse time "Too fast to measure!".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1940 23:59:59: The Flash
+2021-12-02 18:31:27 TRACE: Current line: 13.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 679,Bamberger Michael .,Immo GmbH,0:17:31
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:31".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:31
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #679 00:17:31: Bamberger Michael .
+2021-12-02 18:31:27 TRACE: Current line: 14.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 529,Michal Lewandowski MSc,Linz,0:18:53
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:53
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #529 00:18:53: Michal Lewandowski MSc
+2021-12-02 18:31:27 TRACE: Current line: 15.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Current line: 16.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 712,Nishimura Shogo,Linz,0:16:41
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:41".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:41
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #712 00:16:41: Nishimura Shogo
+2021-12-02 18:31:27 TRACE: Current line: 17.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 994,Kosgei Isaac-Toroitich,Zehnkampf Union,0:15:13
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:15:13".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:13
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #994 00:15:13: Kosgei Isaac-Toroitich
+2021-12-02 18:31:27 TRACE: Current line: 18.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 637,Jung Manuel,2radchaoten.com,0:18:35
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:35".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:35
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Current line: 19.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 633,Natmessnig Herwig Mag.,KV Klagenfurt,0:18:51
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:51".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:51
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #633 00:18:51: Natmessnig Herwig Mag.
+2021-12-02 18:31:27 TRACE: Current line: 20.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1056,Herndler Sigrid,laufend-besser.at,0:19:02
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1056 00:19:02: Herndler Sigrid
+2021-12-02 18:31:27 TRACE: Current line: 21.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 159,Fürst Andreas,Lasberg,0:18:10
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:10".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:10
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #159 00:18:10: Fürst Andreas
+2021-12-02 18:31:27 TRACE: Current line: 22.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 875,Mayrhofer Franz,TriRun Linz,0:17:21
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:21".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:21
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #875 00:17:21: Mayrhofer Franz
+2021-12-02 18:31:27 TRACE: Current line: 23.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 851,Plank Ronald,TriRun Linz,0:17:55
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:55".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:55
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #851 00:17:55: Plank Ronald
+2021-12-02 18:31:27 TRACE: Current line: 24.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 827,Weidenauer Moritz,TriRun Linz,0:18:59
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #827 00:18:59: Weidenauer Moritz
+2021-12-02 18:31:27 TRACE: Current line: 25.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 583,Fegerl Michael,Tri Team 1. USC Traun,0:19:14
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:14".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:14
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #583 00:19:14: Fegerl Michael
+2021-12-02 18:31:27 TRACE: Current line: 26.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 716,Ferdinand Hager,Bike Team Ginner,0:18:03
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:03".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:03
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #716 00:18:03: Ferdinand Hager
+2021-12-02 18:31:27 TRACE: Current line: 27.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 666,Huber Markus,TriRun Linz,0:18:05
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:05".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:05
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #666 00:18:05: Huber Markus
+2021-12-02 18:31:27 TRACE: Current line: 28.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 239,Ortner Dominik,DCC Danube Cycling Club,0:18:18
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:18".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:18
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #239 00:18:18: Ortner Dominik
+2021-12-02 18:31:27 TRACE: Current line: 29.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 389,Exel Dominik,Ried In Traunkreis,0:17:51
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:51".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:51
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Current line: 30.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 366,Adriaans Erwin,Solvistas,0:18:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #366 00:18:06: Adriaans Erwin
+2021-12-02 18:31:27 TRACE: Current line: 31.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33,Lindorfer Manuel,Sportunion Arnreit,0:18:30
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:30".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:30
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #33 00:18:30: Lindorfer Manuel
+2021-12-02 18:31:27 TRACE: Current line: 32.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 805,Kastl Wolfgang,,0:18:02
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:02
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #805 00:18:02: Kastl Wolfgang
+2021-12-02 18:31:27 TRACE: Current line: 33.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 659,Böhm Florian,Haidersport,0:17:52
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:52".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:52
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #659 00:17:52: Böhm Florian
+2021-12-02 18:31:27 TRACE: Current line: 34.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 628,Graschitz Daniel LL.M.(WU),Linz,0:17:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #628 00:17:07: Graschitz Daniel LL.M.(WU)
+2021-12-02 18:31:27 TRACE: Current line: 35.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 383,Dutzler Markus,Ried In Traunkreis,0:19:16
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:16
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #383 00:19:16: Dutzler Markus
+2021-12-02 18:31:27 TRACE: Current line: 36.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 759,Ahammer Daniel,,0:18:24
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:24".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:24
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #759 00:18:24: Ahammer Daniel
+2021-12-02 18:31:27 TRACE: Current line: 37.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1039,Kaufmann Lukas,Immo United Running,0:17:55
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:55".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:55
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1039 00:17:55: Kaufmann Lukas
+2021-12-02 18:31:27 TRACE: Current line: 38.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1053,Schuster Bernadette,SK VÖEST,0:18:15
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:15
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1053 00:18:15: Schuster Bernadette
+2021-12-02 18:31:27 TRACE: Current line: 39.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 764,Pansi Marco,,0:19:09
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:09".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:09
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #764 00:19:09: Pansi Marco
+2021-12-02 18:31:27 TRACE: Current line: 40.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 671,Oberleithner Klemens,RATS Amstetten,0:16:53
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:16:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:16:53
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #671 00:16:53: Oberleithner Klemens
+2021-12-02 18:31:27 TRACE: Current line: 41.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 219,Hofer Elias,Linz,0:19:16
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:16
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #219 00:19:16: Hofer Elias
+2021-12-02 18:31:27 TRACE: Current line: 42.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 225,Hell Christian Mag.,BSV Land OÖ,0:17:59
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #225 00:17:59: Hell Christian Mag.
+2021-12-02 18:31:27 TRACE: Current line: 43.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1032,Ryan Alan,,0:19:00
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:00".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:00
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1032 00:19:00: Ryan Alan
+2021-12-02 18:31:27 TRACE: Current line: 44.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 670,Oberleithner Lukas,RATS Amstetten,0:17:59
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:59
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #670 00:17:59: Oberleithner Lukas
+2021-12-02 18:31:27 TRACE: Current line: 45.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 563,Jungbauer Thomas,Askö Laufwunder Steyr /Machsport,0:18:34
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:34
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #563 00:18:34: Jungbauer Thomas
+2021-12-02 18:31:27 TRACE: Current line: 46.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 384,Gebeshuber David,Ried In Traunkreis,0:19:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #384 00:19:07: Gebeshuber David
+2021-12-02 18:31:27 TRACE: Current line: 47.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 419,Florian Eckerstorfer,SwimBikeRun Enns,0:18:07
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:07".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:07
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #419 00:18:07: Florian Eckerstorfer
+2021-12-02 18:31:27 TRACE: Current line: 48.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1040,Thompson Natalie,,0:19:15
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:15
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1040 00:19:15: Thompson Natalie
+2021-12-02 18:31:27 TRACE: Current line: 49.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 853,Reichel Felix,TriRun Linz,0:17:34
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:34
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #853 00:17:34: Reichel Felix
+2021-12-02 18:31:27 TRACE: Current line: 50.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40,Rabiser Rick Dr.,Linz,0:18:04
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:04".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:04
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #40 00:18:04: Rabiser Rick Dr.
+2021-12-02 18:31:27 TRACE: Current line: 51.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 433,Unger Alex,ASKÖ Swim Bike Run Enns,0:17:20
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:20".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:20
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #433 00:17:20: Unger Alex
+2021-12-02 18:31:27 TRACE: Finished reading from file: data/linz_night_run.csv.
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 659.
+2021-12-02 18:31:27 TRACE: Returning found athlete: #659 00:17:52: Böhm Florian
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 423.
+2021-12-02 18:31:27 TRACE: Could not find athlete 423, returning null.
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 628.
+2021-12-02 18:31:27 TRACE: Returning found athlete: #628 00:17:07: Graschitz Daniel LL.M.(WU)
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 799.
+2021-12-02 18:31:27 TRACE: Could not find athlete 799, returning null.
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 383.
+2021-12-02 18:31:27 TRACE: Returning found athlete: #383 00:19:16: Dutzler Markus
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 25R.
+2021-12-02 18:31:27 TRACE: Could not find athlete 25R, returning null.
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 759.
+2021-12-02 18:31:27 TRACE: Returning found athlete: #759 00:18:24: Ahammer Daniel
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number PROO.
+2021-12-02 18:31:27 TRACE: Could not find athlete PROO, returning null.
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 1039.
+2021-12-02 18:31:27 TRACE: Returning found athlete: #1039 00:17:55: Kaufmann Lukas
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 2344.
+2021-12-02 18:31:27 TRACE: Could not find athlete 2344, returning null.
+2021-12-02 18:31:27 TRACE: Looking for athlete with race number 1053.
+2021-12-02 18:31:27 TRACE: Returning found athlete: #1053 00:18:15: Schuster Bernadette
+2021-12-02 18:31:27 TRACE: Creating sports event "Ironman Leonding".
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 ERROR: Athlete already existing in collection, throwing exception!
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:26
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #24S 00:21:26: Chantal Kiefer
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:29".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:29
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #24S 00:21:29: Kiefer Chantal
+2021-12-02 18:31:27 ERROR: Athlete already existing in collection, throwing exception!
+2021-12-02 18:31:27 TRACE: Creating sports event "Leondinger Ironman".
+2021-12-02 18:31:27 TRACE: Trying to read from file: data/ironman_leonding.csv.
+2021-12-02 18:31:27 ERROR: Exception occured while trying to read from file: data/ironman_leonding.csv
+2021-12-02 18:31:27 TRACE: Creating sports event "10. Linzer Sparkasse City Night Run".
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1056,Herndler Sigrid,laufend-besser.at,0:19:02
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1056 00:19:02: Herndler Sigrid
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 ERROR: Athlete already existing in collection, throwing exception!
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 637,Jung Manuel,2radchaoten.com,0:18:35
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:35".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:35
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1056,Herndler Sigrid,laufend-besser.at,0:19:02
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #1056 00:19:02: Herndler Sigrid
+2021-12-02 18:31:27 ERROR: Athlete already existing in collection, throwing exception!
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 389,Exel Dominik,Ried In Traunkreis,0:17:51
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:51".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:51
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Creating sports event "12. Linz Triathlon".
+2021-12-02 18:31:27 TRACE: Fetching top 10 athletes.
+2021-12-02 18:31:27 TRACE: Returning top 0 athletes.
+2021-12-02 18:31:27 TRACE: Trying to read from file: data/linz_tria_complete.csv.
+2021-12-02 18:31:27 TRACE: Found 60 lines, processing them.
+2021-12-02 18:31:27 TRACE: Current line: 1.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37R,Daniela Hornaus,TriRun Family,0:56:25,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:25".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:25
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #37R 00:56:25: Daniela Hornaus
+2021-12-02 18:31:27 TRACE: Current line: 2.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33B,Karl Wakolm,Erymed Power Team,1:13:25,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:13:25".
+2021-12-02 18:31:27 TRACE: Returning time: 01:13:25
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #33B 01:13:25: Karl Wakolm
+2021-12-02 18:31:27 TRACE: Current line: 3.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28S,Peter Pötsch,BMW Classic,13:42,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "13:42".
+2021-12-02 18:31:27 TRACE: Returning time: 00:13:42
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #28S 00:13:42: Peter Pötsch
+2021-12-02 18:31:27 TRACE: Current line: 4.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40S,Margit Käferböck,Arbö Ladies,17:13,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:13".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:13
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #40S 00:17:13: Margit Käferböck
+2021-12-02 18:31:27 TRACE: Current line: 5.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32S,Stefan Jäger,FH Oberösterreich / Campus Hagenberg,21:06,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:06
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #32S 00:21:06: Stefan Jäger
+2021-12-02 18:31:27 TRACE: Current line: 6.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39R,Stefan Brungraber,Team Sepp`n Wirt,0:55:59,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:55:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:55:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #39R 00:55:59: Stefan Brungraber
+2021-12-02 18:31:27 TRACE: Current line: 7.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30R,Michaela Endmayr-Weber,RACE For Gold,1:13:44,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:13:44".
+2021-12-02 18:31:27 TRACE: Returning time: 01:13:44
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #30R 01:13:44: Michaela Endmayr-Weber
+2021-12-02 18:31:27 TRACE: Current line: 8.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40R,Klara Oberhumer,Arbö Ladies,0:58:26,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:58:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:58:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #40R 00:58:26: Klara Oberhumer
+2021-12-02 18:31:27 TRACE: Current line: 9.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34S,Christoph Prem,ÖAMTC HRINKOW Bikes Steyr,11:59,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "11:59".
+2021-12-02 18:31:27 TRACE: Returning time: 00:11:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #34S 00:11:59: Christoph Prem
+2021-12-02 18:31:27 TRACE: Current line: 10.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1B,Markus Durstberger,Dursti MP,1:39:09,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:39:09".
+2021-12-02 18:31:27 TRACE: Returning time: 01:39:09
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #1B 01:39:09: Markus Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 11.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2B,Andreas Madlmair,SV Gallneukirchen,1:12:39,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:12:39".
+2021-12-02 18:31:27 TRACE: Returning time: 01:12:39
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #2B 01:12:39: Andreas Madlmair
+2021-12-02 18:31:27 TRACE: Current line: 12.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34R,Stefan Füreder,ÖAMTC HRINKOW Bikes Steyr,0:40:03,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:40:03".
+2021-12-02 18:31:27 TRACE: Returning time: 00:40:03
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #34R 00:40:03: Stefan Füreder
+2021-12-02 18:31:27 TRACE: Current line: 13.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39B,Alexander Tohati,Team Sepp`n Wirt,1:24:23,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:24:23".
+2021-12-02 18:31:27 TRACE: Returning time: 01:24:23
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #39B 01:24:23: Alexander Tohati
+2021-12-02 18:31:27 TRACE: Current line: 14.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2S,Julia Schaffelhofer,SV Gallneukirchen,14:57,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:57".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:57
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #2S 00:14:57: Julia Schaffelhofer
+2021-12-02 18:31:27 TRACE: Current line: 15.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23R,Bianca Tomani,Ladies First,0:55:48,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:55:48".
+2021-12-02 18:31:27 TRACE: Returning time: 00:55:48
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #23R 00:55:48: Bianca Tomani
+2021-12-02 18:31:27 TRACE: Current line: 16.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24S,Chantal Kiefer,FernFH,21:26,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #24S 00:21:26: Chantal Kiefer
+2021-12-02 18:31:27 TRACE: Current line: 17.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29S,Judith Schmidsberger,Die Drei,14:53,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:53
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #29S 00:14:53: Judith Schmidsberger
+2021-12-02 18:31:27 TRACE: Current line: 18.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26R,Conrad Anderl,Ortho Express / Wanggo Endurance Team,0:47:09,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:09".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:09
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #26R 00:47:09: Conrad Anderl
+2021-12-02 18:31:27 TRACE: Current line: 19.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24R,Walter Müllner,FernFH,0:48:16,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:48:16".
+2021-12-02 18:31:27 TRACE: Returning time: 00:48:16
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #24R 00:48:16: Walter Müllner
+2021-12-02 18:31:27 TRACE: Current line: 20.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28R,Joseph Honeder,BMW Classic,0:46:58,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:46:58".
+2021-12-02 18:31:27 TRACE: Returning time: 00:46:58
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #28R 00:46:58: Joseph Honeder
+2021-12-02 18:31:27 TRACE: Current line: 21.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35B,Herta Mair,IRONTEAM Eferding Cell Active,1:26:28,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:28".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:28
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #35B 01:26:28: Herta Mair
+2021-12-02 18:31:27 TRACE: Current line: 22.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21B,Roman Burgsteiner,Die Atheisten,1:24:02,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:24:02".
+2021-12-02 18:31:27 TRACE: Returning time: 01:24:02
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #21B 01:24:02: Roman Burgsteiner
+2021-12-02 18:31:27 TRACE: Current line: 23.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 40B,Doris Weiß,Arbö Ladies,1:30:05,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:30:05".
+2021-12-02 18:31:27 TRACE: Returning time: 01:30:05
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #40B 01:30:05: Doris Weiß
+2021-12-02 18:31:27 TRACE: Current line: 24.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31B,Daniel Weinberger,Tri Team Kaiser 1,1:27:11,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:27:11".
+2021-12-02 18:31:27 TRACE: Returning time: 01:27:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #31B 01:27:11: Daniel Weinberger
+2021-12-02 18:31:27 TRACE: Current line: 25.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23S,Joanna Planke,Ladies First,17:11,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:11".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #23S 00:17:11: Joanna Planke
+2021-12-02 18:31:27 TRACE: Current line: 26.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 24B,Walter Müllner,FernFH,1:27:12,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:27:12".
+2021-12-02 18:31:27 TRACE: Returning time: 01:27:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #24B 01:27:12: Walter Müllner
+2021-12-02 18:31:27 TRACE: Current line: 27.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 2R,Harald Seibert,SV Gallneukirchen,0:47:11,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:11".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:11
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #2R 00:47:11: Harald Seibert
+2021-12-02 18:31:27 TRACE: Current line: 28.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35R,Stephan Ott,IRONTEAM Eferding Cell Active,0:50:26,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:50:26".
+2021-12-02 18:31:27 TRACE: Returning time: 00:50:26
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #35R 00:50:26: Stephan Ott
+2021-12-02 18:31:27 TRACE: Current line: 29.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 28B,Helmut Schürhagl,BMW Classic,1:16:18,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:16:18".
+2021-12-02 18:31:27 TRACE: Returning time: 01:16:18
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #28B 01:16:18: Helmut Schürhagl
+2021-12-02 18:31:27 TRACE: Current line: 30.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31R,Angelika Gottinger,Tri Team Kaiser 1,0:58:12,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:58:12".
+2021-12-02 18:31:27 TRACE: Returning time: 00:58:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #31R 00:58:12: Angelika Gottinger
+2021-12-02 18:31:27 TRACE: Current line: 31.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37S,Fabian Hornaus,TriRun Family,15:43,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "15:43".
+2021-12-02 18:31:27 TRACE: Returning time: 00:15:43
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #37S 00:15:43: Fabian Hornaus
+2021-12-02 18:31:27 TRACE: Current line: 32.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 13S,Carlo Pedersoli,Bud Spencer & Terence Hill,DNF,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "DNF".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #13S 23:59:59: Carlo Pedersoli
+2021-12-02 18:31:27 TRACE: Current line: 33.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 37B,Hubert Lehenbauer,TriRun Family,1:18:30,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:18:30".
+2021-12-02 18:31:27 TRACE: Returning time: 01:18:30
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #37B 01:18:30: Hubert Lehenbauer
+2021-12-02 18:31:27 TRACE: Current line: 34.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 39S,Stefan Enzenebner,Team Sepp`n Wirt,18:33,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "18:33".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:33
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #39S 00:18:33: Stefan Enzenebner
+2021-12-02 18:31:27 TRACE: Current line: 35.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 23B,Katrin Ecker,Ladies First,1:34:21,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:34:21".
+2021-12-02 18:31:27 TRACE: Returning time: 01:34:21
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #23B 01:34:21: Katrin Ecker
+2021-12-02 18:31:27 TRACE: Current line: 36.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26B,Daniel Pettinger,Ortho Express / Wanggo Endurance Team,1:05:38,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:05:38".
+2021-12-02 18:31:27 TRACE: Returning time: 01:05:38
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #26B 01:05:38: Daniel Pettinger
+2021-12-02 18:31:27 TRACE: Current line: 37.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30B,Dietmar Endmayr,RACE For Gold,1:54:08,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:54:08".
+2021-12-02 18:31:27 TRACE: Returning time: 01:54:08
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #30B 01:54:08: Dietmar Endmayr
+2021-12-02 18:31:27 TRACE: Current line: 38.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21S,Michael Hausmann,Die Atheisten,20:22,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "20:22".
+2021-12-02 18:31:27 TRACE: Returning time: 00:20:22
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #21S 00:20:22: Michael Hausmann
+2021-12-02 18:31:27 TRACE: Current line: 39.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1S,Jakob Durstberger,Dursti MP,18:34,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "18:34".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:34
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #1S 00:18:34: Jakob Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 40.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38R,Christoph Strassmayer,Erstversuch,0:56:54,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:54".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:54
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #38R 00:56:54: Christoph Strassmayer
+2021-12-02 18:31:27 TRACE: Current line: 41.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 30S,Anne Weber,RACE For Gold,21:15,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "21:15".
+2021-12-02 18:31:27 TRACE: Returning time: 00:21:15
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #30S 00:21:15: Anne Weber
+2021-12-02 18:31:27 TRACE: Current line: 42.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33S,Thomas Skarzynski,Erymed Power Team,14:52,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "14:52".
+2021-12-02 18:31:27 TRACE: Returning time: 00:14:52
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #33S 00:14:52: Thomas Skarzynski
+2021-12-02 18:31:27 TRACE: Current line: 43.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 21R,Wolfgang Pramhas,Die Atheisten,1:03:37,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:03:37".
+2021-12-02 18:31:27 TRACE: Returning time: 01:03:37
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #21R 01:03:37: Wolfgang Pramhas
+2021-12-02 18:31:27 TRACE: Current line: 44.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 12B,Jan Ullrich,Doping Is Fun,Obviously disqualified...,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "Obviously disqualified...".
+2021-12-02 18:31:27 ERROR: Time string does not have enough values.
+2021-12-02 18:31:27 TRACE: Returning time: 23:59:59
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #12B 23:59:59: Jan Ullrich
+2021-12-02 18:31:27 TRACE: Current line: 45.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 33R,Thomas Aichbauer,Erymed Power Team,0:44:38,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:44:38".
+2021-12-02 18:31:27 TRACE: Returning time: 00:44:38
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #33R 00:44:38: Thomas Aichbauer
+2021-12-02 18:31:27 TRACE: Current line: 46.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29B,Manfred Mühlbacher,Die Drei,1:19:04,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:19:04".
+2021-12-02 18:31:27 TRACE: Returning time: 01:19:04
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #29B 01:19:04: Manfred Mühlbacher
+2021-12-02 18:31:27 TRACE: Current line: 47.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25R,Werner Wetzlinger,FH Oberösterreich / Campus Steyr,0:47:50,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:47:50".
+2021-12-02 18:31:27 TRACE: Returning time: 00:47:50
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #25R 00:47:50: Werner Wetzlinger
+2021-12-02 18:31:27 TRACE: Current line: 48.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32B,Klaus Schönberger,FH Oberösterreich / Campus Hagenberg,1:29:41,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:29:41".
+2021-12-02 18:31:27 TRACE: Returning time: 01:29:41
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #32B 01:29:41: Klaus Schönberger
+2021-12-02 18:31:27 TRACE: Current line: 49.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 35S,Erwin Schwarzbauer,IRONTEAM Eferding Cell Active,17:08,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:08".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:08
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #35S 00:17:08: Erwin Schwarzbauer
+2021-12-02 18:31:27 TRACE: Current line: 50.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 29R,Thomas Pattinger,Die Drei,0:45:53,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:45:53".
+2021-12-02 18:31:27 TRACE: Returning time: 00:45:53
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #29R 00:45:53: Thomas Pattinger
+2021-12-02 18:31:27 TRACE: Current line: 51.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 34B,Karl Tutschek,ÖAMTC HRINKOW Bikes Steyr,1:09:49,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:09:49".
+2021-12-02 18:31:27 TRACE: Returning time: 01:09:49
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #34B 01:09:49: Karl Tutschek
+2021-12-02 18:31:27 TRACE: Current line: 52.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 26S,Daniela Weber,Ortho Express / Wanggo Endurance Team,19:02,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "19:02".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:02
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #26S 00:19:02: Daniela Weber
+2021-12-02 18:31:27 TRACE: Current line: 53.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 1R,Georg Durstberger,Dursti MP,0:56:22,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:56:22".
+2021-12-02 18:31:27 TRACE: Returning time: 00:56:22
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #1R 00:56:22: Georg Durstberger
+2021-12-02 18:31:27 TRACE: Current line: 54.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25B,Harald Kindermann,FH Oberösterreich / Campus Steyr,1:26:12,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:12".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:12
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #25B 01:26:12: Harald Kindermann
+2021-12-02 18:31:27 TRACE: Current line: 55.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38B,Wolfgang Schneider,Erstversuch,1:26:16,BIKE
+2021-12-02 18:31:27 TRACE: Trying to parse time "1:26:16".
+2021-12-02 18:31:27 TRACE: Returning time: 01:26:16
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: BIKE #38B 01:26:16: Wolfgang Schneider
+2021-12-02 18:31:27 TRACE: Current line: 56.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 25S,Michal Karpowicz,FH Oberösterreich / Campus Steyr,17:03,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:03".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:03
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #25S 00:17:03: Michal Karpowicz
+2021-12-02 18:31:27 TRACE: Current line: 57.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 38S,Michael Kienberger,Erstversuch,20:31,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "20:31".
+2021-12-02 18:31:27 TRACE: Returning time: 00:20:31
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #38S 00:20:31: Michael Kienberger
+2021-12-02 18:31:27 TRACE: Current line: 58.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 32R,Lukas Koblmüller,FH Oberösterreich / Campus Hagenberg,0:52:32,RUN
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:52:32".
+2021-12-02 18:31:27 TRACE: Returning time: 00:52:32
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: RUN #32R 00:52:32: Lukas Koblmüller
+2021-12-02 18:31:27 TRACE: Current line: 59.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 31S,Jaqueline Forster,Tri Team Kaiser 1,17:41,SWIM
+2021-12-02 18:31:27 TRACE: Trying to parse time "17:41".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:41
+2021-12-02 18:31:27 TRACE: Line has 5 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: SWIM #31S 00:17:41: Jaqueline Forster
+2021-12-02 18:31:27 TRACE: Finished reading from file: data/linz_tria_complete.csv.
+2021-12-02 18:31:27 TRACE: Fetching top 20 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #34S 00:11:59: Christoph Prem
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #28S 00:13:42: Peter Pötsch
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #33S 00:14:52: Thomas Skarzynski
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #29S 00:14:53: Judith Schmidsberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #2S 00:14:57: Julia Schaffelhofer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #37S 00:15:43: Fabian Hornaus
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #25S 00:17:03: Michal Karpowicz
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #35S 00:17:08: Erwin Schwarzbauer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #23S 00:17:11: Joanna Planke
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #40S 00:17:13: Margit Käferböck
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #31S 00:17:41: Jaqueline Forster
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #39S 00:18:33: Stefan Enzenebner
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #1S 00:18:34: Jakob Durstberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #26S 00:19:02: Daniela Weber
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #21S 00:20:22: Michael Hausmann
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #38S 00:20:31: Michael Kienberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #32S 00:21:06: Stefan Jäger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #30S 00:21:15: Anne Weber
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #24S 00:21:26: Chantal Kiefer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #13S 23:59:59: Carlo Pedersoli
+2021-12-02 18:31:27 TRACE: Returning top 20 athletes.
+2021-12-02 18:31:27 TRACE: Fetching top 100 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #34S 00:11:59: Christoph Prem
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #28S 00:13:42: Peter Pötsch
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #33S 00:14:52: Thomas Skarzynski
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #29S 00:14:53: Judith Schmidsberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #2S 00:14:57: Julia Schaffelhofer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #37S 00:15:43: Fabian Hornaus
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #25S 00:17:03: Michal Karpowicz
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #35S 00:17:08: Erwin Schwarzbauer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #23S 00:17:11: Joanna Planke
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #40S 00:17:13: Margit Käferböck
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #31S 00:17:41: Jaqueline Forster
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #39S 00:18:33: Stefan Enzenebner
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #1S 00:18:34: Jakob Durstberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #26S 00:19:02: Daniela Weber
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #21S 00:20:22: Michael Hausmann
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #38S 00:20:31: Michael Kienberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #32S 00:21:06: Stefan Jäger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #30S 00:21:15: Anne Weber
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #24S 00:21:26: Chantal Kiefer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: SWIM #13S 23:59:59: Carlo Pedersoli
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #26B 01:05:38: Daniel Pettinger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #34B 01:09:49: Karl Tutschek
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #2B 01:12:39: Andreas Madlmair
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #33B 01:13:25: Karl Wakolm
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #28B 01:16:18: Helmut Schürhagl
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #37B 01:18:30: Hubert Lehenbauer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #29B 01:19:04: Manfred Mühlbacher
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #21B 01:24:02: Roman Burgsteiner
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #39B 01:24:23: Alexander Tohati
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #25B 01:26:12: Harald Kindermann
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #38B 01:26:16: Wolfgang Schneider
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #35B 01:26:28: Herta Mair
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #31B 01:27:11: Daniel Weinberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #24B 01:27:12: Walter Müllner
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #32B 01:29:41: Klaus Schönberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #40B 01:30:05: Doris Weiß
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #23B 01:34:21: Katrin Ecker
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #1B 01:39:09: Markus Durstberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #30B 01:54:08: Dietmar Endmayr
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: BIKE #12B 23:59:59: Jan Ullrich
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #34R 00:40:03: Stefan Füreder
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #33R 00:44:38: Thomas Aichbauer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #29R 00:45:53: Thomas Pattinger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #28R 00:46:58: Joseph Honeder
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #26R 00:47:09: Conrad Anderl
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #2R 00:47:11: Harald Seibert
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #25R 00:47:50: Werner Wetzlinger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #24R 00:48:16: Walter Müllner
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #35R 00:50:26: Stephan Ott
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #32R 00:52:32: Lukas Koblmüller
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #23R 00:55:48: Bianca Tomani
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #39R 00:55:59: Stefan Brungraber
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #1R 00:56:22: Georg Durstberger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #37R 00:56:25: Daniela Hornaus
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #38R 00:56:54: Christoph Strassmayer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #31R 00:58:12: Angelika Gottinger
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #40R 00:58:26: Klara Oberhumer
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #21R 01:03:37: Wolfgang Pramhas
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: RUN #30R 01:13:44: Michaela Endmayr-Weber
+2021-12-02 18:31:27 TRACE: Returning top 59 athletes.
+2021-12-02 18:31:27 TRACE: Creating sports event "10. Linzer Sparkasse City Night Run".
+2021-12-02 18:31:27 TRACE: Creating sports event "Leondinger Ironman".
+2021-12-02 18:31:27 TRACE: Fetching top 10 athletes.
+2021-12-02 18:31:27 TRACE: Returning top 0 athletes.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 646,Kienberger Michael Mag.,FHOÖ Sportsteam,0:19:06
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:06".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:06
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Fetching top 10 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Returning top 1 athletes.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 637,Jung Manuel,2radchaoten.com,0:18:35
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:18:35".
+2021-12-02 18:31:27 TRACE: Returning time: 00:18:35
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Fetching top 10 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Returning top 2 athletes.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 389,Exel Dominik,Ried In Traunkreis,0:17:51
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:17:51".
+2021-12-02 18:31:27 TRACE: Returning time: 00:17:51
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Fetching top 3 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Returning top 3 athletes.
+2021-12-02 18:31:27 TRACE: Trying to create athlete from string: 583,Fegerl Michael,Tri Team 1. USC Traun,0:19:14
+2021-12-02 18:31:27 TRACE: Trying to parse time "0:19:14".
+2021-12-02 18:31:27 TRACE: Returning time: 00:19:14
+2021-12-02 18:31:27 TRACE: Line has 4 values, creating athlete.
+2021-12-02 18:31:27 TRACE: Created (tri-)athlete, returning it:
+2021-12-02 18:31:27 TRACE: Trying to add the following athlete: #583 00:19:14: Fegerl Michael
+2021-12-02 18:31:27 TRACE: Fetching top 3 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Returning top 3 athletes.
+2021-12-02 18:31:27 TRACE: Fetching top 50 athletes.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #389 00:17:51: Exel Dominik
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #637 00:18:35: Jung Manuel
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #646 00:19:06: Kienberger Michael Mag.
+2021-12-02 18:31:27 TRACE: Adding athlete to result list: #583 00:19:14: Fegerl Michael
+2021-12-02 18:31:27 TRACE: Returning top 4 athletes.
