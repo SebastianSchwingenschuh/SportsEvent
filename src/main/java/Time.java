@@ -1,4 +1,4 @@
-public class Time implements Comparable<Time>{
+public class Time implements Comparable<Time> {
     private int hours;
     private int minutes;
     private int seconds;
@@ -20,10 +20,9 @@ public class Time implements Comparable<Time>{
     }
 
     public void setHours(int hours) {
-        if(hours < 0 || hours > 23){
+        if (hours < 0 || hours > 23) {
             this.hours = 23;
-        }
-        else{
+        } else {
             this.hours = hours;
         }
     }
@@ -33,10 +32,9 @@ public class Time implements Comparable<Time>{
     }
 
     public void setMinutes(int minutes) {
-        if(minutes < 0 || minutes > 59){
+        if (minutes < 0 || minutes > 59) {
             this.minutes = 59;
-        }
-        else{
+        } else {
             this.minutes = minutes;
         }
     }
@@ -46,34 +44,33 @@ public class Time implements Comparable<Time>{
     }
 
     public void setSeconds(int seconds) {
-        if(seconds < 0 || seconds > 59){
+        if (seconds < 0 || seconds > 59) {
             this.seconds = 59;
-        }
-        else{
+        } else {
             this.seconds = seconds;
         }
     }
 
-    public static Time parse(String s){
+    public static Time parse(String s) {
         Time result = new Time();
-        if(s == null || s.isEmpty()){
+        if (s == null || s.isEmpty()) {
             return result;
         }
         String[] parts = s.split(":");
-        if(parts.length != 2 && parts.length != 3){
+        if (parts.length != 2 && parts.length != 3) {
             return result;
         }
 
-        try{
+        try {
             int hours = 0;
             int minutes = 0;
             int seconds = 0;
 
-            if(parts.length == 3){
+            if (parts.length == 3) {
                 hours = Integer.parseInt(parts[0]);
                 minutes = Integer.parseInt(parts[1]);
                 seconds = Integer.parseInt(parts[2]);
-            } else if (parts.length == 2){
+            } else if (parts.length == 2) {
                 minutes = Integer.parseInt(parts[0]);
                 seconds = Integer.parseInt(parts[1]);
             }
@@ -83,7 +80,7 @@ public class Time implements Comparable<Time>{
             result.setHours(hours);
             result.setMinutes(minutes);
             result.setSeconds(seconds);
-        } catch(NumberFormatException e){
+        } catch (NumberFormatException e) {
             return result = new Time();
         }
         return result;
