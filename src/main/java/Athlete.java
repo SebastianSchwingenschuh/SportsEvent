@@ -49,7 +49,7 @@ public class Athlete implements Comparable<Athlete> {
     @Override
     public String toString() {
         // "#4 02:01:39: Eliud Kipchoge", bestMarathonRunner.toString()
-        return String.format("#%d %s: %s", Integer.parseInt(this.getRaceNumber()), this.getTime(), this.getName());
+        return String.format("#%s %s: %s", this.getRaceNumber(), this.getTime(), this.getName());
     }
 
     @Override
